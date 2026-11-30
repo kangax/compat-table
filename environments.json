@@ -2448,22 +2448,30 @@
     "short": "FF 160",
     "release": "2026-11-10",
     "retire": "2026-11-24",
-    "obsolete": false
+    "obsolete": true
   },
   "firefox161": {
-    "full": "Firefox 161 Beta",
+    "full": "Firefox 161",
     "family": "SpiderMonkey",
     "short": "FF 161",
     "release": "2026-11-24",
     "retire": "2026-12-08",
-    "unstable": true
+    "obsolete": false
   },
   "firefox162": {
-    "full": "Firefox 162 Nightly",
+    "full": "Firefox 162 Beta",
     "family": "SpiderMonkey",
     "short": "FF 162",
     "release": "2026-12-08",
     "retire": "2027-01-12",
+    "unstable": true
+  },
+  "firefox163": {
+    "full": "Firefox 163 Nightly",
+    "family": "SpiderMonkey",
+    "short": "FF 163",
+    "release": "2027-01-12",
+    "retire": "2027-01-26",
     "unstable": true
   },
   "opera7": {
