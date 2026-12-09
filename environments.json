@@ -2088,7 +2088,7 @@
     "family": "SpiderMonkey",
     "short": "FF 115 ESR",
     "release": "2023-07-04",
-    "retire": "2027-03-01",
+    "retire": "2027-03-23",
     "obsolete": false
   },
   "firefox116": {
@@ -2329,7 +2329,7 @@
     "short": "FF 145",
     "release": "2025-11-11",
     "retire": "2025-12-09",
-    "obsolete": true
+    "obsolete": "very"
   },
   "firefox146": {
     "full": "Firefox 146",
@@ -2392,6 +2392,7 @@
     "family": "SpiderMonkey",
     "short": "FF 153 ESR",
     "release": "2026-07-21",
+    "retire": "2027-09-07",
     "obsolete": false
   },
   "firefox154": {
@@ -2456,22 +2457,30 @@
     "short": "FF 161",
     "release": "2026-11-24",
     "retire": "2026-12-08",
-    "obsolete": false
+    "obsolete": true
   },
   "firefox162": {
-    "full": "Firefox 162 Beta",
+    "full": "Firefox 162",
     "family": "SpiderMonkey",
     "short": "FF 162",
     "release": "2026-12-08",
     "retire": "2027-01-12",
-    "unstable": true
+    "obsolete": false
   },
   "firefox163": {
-    "full": "Firefox 163 Nightly",
+    "full": "Firefox 163 Beta",
     "family": "SpiderMonkey",
     "short": "FF 163",
     "release": "2027-01-12",
     "retire": "2027-01-26",
+    "unstable": true
+  },
+  "firefox164": {
+    "full": "Firefox 164 Nightly",
+    "family": "SpiderMonkey",
+    "short": "FF 164",
+    "release": "2027-01-26",
+    "retire": "2027-02-09",
     "unstable": true
   },
   "opera7": {
